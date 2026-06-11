@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Awesome Medical Tourism in China"
+message: "If you use this resource, please cite it as below."
+type: dataset
+url: "https://github.com/WantForeignJob/awesome-medical-tourism-china"
+authors:
+  - family-names: "China Medical Connect"
+    website: "https://medtourmatch.com"
+repository-code: "https://github.com/WantForeignJob/awesome-medical-tourism-china"
+keywords:
+  - "medical tourism"
+  - "China healthcare"
+  - "medical travel"
+  - "international patients"
+  - "healthcare costs"
+license: "MIT"

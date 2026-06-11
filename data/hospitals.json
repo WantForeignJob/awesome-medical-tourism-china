@@ -1,0 +1,69 @@
+{
+  "source": "https://medtourmatch.com",
+  "last_updated": "2026-05-30",
+  "hospitals": [
+    {
+      "name": "Ruijin Hospital",
+      "city": "Shanghai",
+      "specialties": ["oncology", "cardiology", "endocrinology", "hematology"],
+      "international_patient_dept": true,
+      "website": "https://www.ruijin.com.cn",
+      "notes": "Affiliated with Shanghai Jiao Tong University School of Medicine. One of China's oldest and most prestigious hospitals."
+    },
+    {
+      "name": "Huashan Hospital",
+      "city": "Shanghai",
+      "specialties": ["neurosurgery", "dermatology", "hand surgery", "neurology"],
+      "international_patient_dept": true,
+      "website": "https://www.huashan.org.cn",
+      "notes": "Affiliated with Fudan University. World-renowned neurosurgery department."
+    },
+    {
+      "name": "Zhongshan Hospital",
+      "city": "Shanghai",
+      "specialties": ["cardiology", "hepatology", "general surgery", "organ transplant"],
+      "international_patient_dept": true,
+      "website": "https://www.zs-hospital.sh.cn",
+      "notes": "Affiliated with Fudan University. Leading cardiology center in China."
+    },
+    {
+      "name": "Shanghai Cancer Center",
+      "city": "Shanghai",
+      "specialties": ["oncology", "radiotherapy", "surgical oncology", "CAR-T therapy"],
+      "international_patient_dept": true,
+      "website": "https://www.shca.org.cn",
+      "notes": "Affiliated with Fudan University. China's premier cancer treatment center."
+    },
+    {
+      "name": "Peking Union Medical College Hospital (PUMCH)",
+      "city": "Beijing",
+      "specialties": ["complex diseases", "oncology", "rare diseases", "endocrinology"],
+      "international_patient_dept": true,
+      "website": "https://www.pumch.cn",
+      "notes": "Often called 'China's Mayo Clinic'. The most prestigious hospital in China."
+    },
+    {
+      "name": "PLA General Hospital (301)",
+      "city": "Beijing",
+      "specialties": ["cardiology", "oncology", "organ transplant", "urology"],
+      "international_patient_dept": true,
+      "website": "https://www.301hospital.com.cn",
+      "notes": "One of the largest hospitals in China with extensive international patient experience."
+    },
+    {
+      "name": "Nanfang Hospital",
+      "city": "Guangzhou",
+      "specialties": ["oncology", "nephrology", "burns", "dermatology"],
+      "international_patient_dept": true,
+      "notes": "Affiliated with Southern Medical University. Strong burn and dermatology departments."
+    },
+    {
+      "name": "Guangdong Provincial People's Hospital",
+      "city": "Guangzhou",
+      "specialties": ["cardiology", "respiratory", "geriatrics"],
+      "international_patient_dept": true,
+      "website": "https://www.gdghospital.org.cn",
+      "notes": "Leading cardiology center in southern China."
+    }
+  ]
+}
